@@ -1,17 +1,20 @@
 # Databases for Business Analytics
 
-A brief introductory course to relational databases and SQL, targeting people interested in learning SQL for data analysis. This course does not cover database administration topics such as indexing, transactions, or stored procedures.
+**Panos Ipeirotis · NYU Stern**
 
-**Platform:** Google BigQuery  
-**Datasets:** `nyu-datasets.imdb` and `nyu-datasets.facebook`
+Learn to design relational databases and use SQL to answer business questions. How many cars are for sale? Can a customer have zero orders and still appear in a sales report? What happens to the average movie rating when some ratings are missing?
 
----
+## Watch the lectures
 
-## Course Videos
+[**Watch the full YouTube playlist**](https://www.youtube.com/playlist?list=PLqAPn_b_yx0QcOgEvAKQQ5yzplFI-FOQI) · [Video guide by topic and duration](videos.md)
 
-[Full YouTube Playlist](https://www.youtube.com/playlist?list=PLqAPn_b_yx0QcOgEvAKQQ5yzplFI-FOQI)
+The first four modules have **42 instructional videos** totaling about **5½ hours**. Start with the [course introduction](https://www.youtube.com/watch?v=dw3jFpkbAdM), or jump to [relationships and cardinalities](https://www.youtube.com/watch?v=ecDKgZ9giWs), [missing values](https://www.youtube.com/watch?v=6OHuAEF440Q), [outer joins](https://www.youtube.com/watch?v=YxsXj47MW_E) or [grouping by year](https://www.youtube.com/watch?v=6jmu1IAvKz8).
 
----
+## Work with the data
+
+- **[Try three queries in BigQuery](bigquery/)** using the public [`nyu-datasets` project](https://console.cloud.google.com/bigquery?p=nyu-datasets&page=project). Start with a shortlist of movies, then see what changes when you add genres.
+- **[Work through the Fall 2026 assignments](offerings/2026-fall/)** from NYU Brightspace. Design a vehicle marketplace, analyze music plays and verify SQL proposed by an AI assistant.
+- **[Browse practice questions by topic](question-bank/by-topic.md)** or [open the database diagrams](schemas/).
 
 ## Modules
 
@@ -45,7 +48,7 @@ A brief introductory course to relational databases and SQL, targeting people in
 - Filtering groups with `HAVING`
 - Combining JOINs and GROUP BY
 
-### [Module 5: Subqueries](module4/)
+### [Module 5: Subqueries](module5/)
 
 - Subqueries with single-value results
 - Semi-joins and Anti-joins using `IN`
@@ -93,7 +96,7 @@ A brief introductory course to relational databases and SQL, targeting people in
 
 All notebooks use Google BigQuery. To run them:
 
-1. Open any notebook in Google Colab (use the badge above)
+1. Open a course notebook in Google Colab
 2. Authenticate with your Google account
 3. Replace `'your-project-id'` with your Google Cloud project ID
 

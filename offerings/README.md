@@ -4,6 +4,8 @@ Each subdirectory is one offering of *Databases for Business Analytics* (one
 semester, one section). Module content stays in the top-level `module*/`
 folders — only **per-offering** material lives here.
 
+[Fall 2026 · TECH-UB 26](2026-fall/) includes the BigQuery setup and assignments on database design, filtering, joins, aggregation and subqueries.
+
 ## Layout
 
 ```

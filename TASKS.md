@@ -57,8 +57,7 @@ Topics that don't yet have a module:
 
 ### Module 5 — Subqueries
 
-- [ ] Fix README link in root `README.md` — Module 5 currently points to
-      `module4/` instead of `module5/`.
+- [x] Fix the Module 5 link in the root `README.md` to point to `module5/`.
 - [ ] Add a CTE-vs-temp-table-vs-view comparison table.
 
 ### Module 6 — Window Functions

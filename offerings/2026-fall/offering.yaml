@@ -1,0 +1,17 @@
+course:
+  code: TECH-UB.26
+  title: Databases for Business Analytics
+  institution: NYU Stern
+
+term:
+  year: 2026
+  season: fall
+  section: "001"
+
+instructor:
+  name: Panos Ipeirotis
+
+brightspace:
+  base_url: https://brightspace.nyu.edu
+  course_id: 600663
+  label: Databases for Business Analytics - Fall 2026, first seven weeks
